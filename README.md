@@ -48,9 +48,13 @@ I'm **not a traditional software developer**. I build practical tools *with* AI 
 
 That's how I think AI should be used at work: humans stay accountable, and the process is transparent.
 
-## Projects
+## 🛠️ Projects
 
-🚧 **Governed AI for AML** *(in progress)*: an AML transaction-monitoring prototype with explainable alerts, delivered with its full governance pack. That pack includes an EU AI Act risk classification, a model card, a risk & controls register and a DPIA. It uses public synthetic data only.
+### [Governed AI for AML](https://lembuilds.github.io/governed-ai-aml/) · [code and governance pack](https://github.com/LemBuilds/governed-ai-aml)
+
+A transaction-monitoring prototype on 5 million synthetic transactions that flags suspicious accounts, explains every alert in plain English and leaves every decision to a person. It comes with a full governance pack: EU AI Act classification, model card, risk and controls register, DPIA and human oversight procedure.
+
+**On a held-out test week:** 7.4 times better than random at finding laundering accounts, with the first 1,000 alerts in risk order 11.7% genuine against 6.6% overall. **Try it:** review real alerts and check your decisions against the answers.
 
 *More coming: everyday tools that solve small, real problems.*
 
