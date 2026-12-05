@@ -48,13 +48,27 @@ I'm **not a traditional software developer**. I build practical tools *with* AI 
 
 That's how I think AI should be used at work: humans stay accountable, and the process is transparent.
 
-## 🛠️ Projects
+## Projects
 
-### [Governed AI for AML](https://lembuilds.github.io/governed-ai-aml/) · [code and governance pack](https://github.com/LemBuilds/governed-ai-aml)
+### 🔍 [Governed AI for AML](https://lembuilds.github.io/governed-ai-aml/): explainable transaction monitoring
 
-A transaction-monitoring prototype on 5 million synthetic transactions that flags suspicious accounts, explains every alert in plain English and leaves every decision to a person. It comes with a full governance pack: EU AI Act classification, model card, risk and controls register, DPIA and human oversight procedure.
+A transaction-monitoring prototype that flags possible money laundering in IBM's public synthetic AMLworld data. Four typology rules raise the alerts, and an explainable model ranks them so an analyst knows where to start. Around it sits the governance pack a regulated firm would ask for: EU AI Act classification, model card, risk & controls register, DPIA, human oversight procedure.
 
-**On a held-out test week:** 7.4 times better than random at finding laundering accounts, with the first 1,000 alerts in risk order 11.7% genuine against 6.6% overall. **Try it:** review real alerts and check your decisions against the answers.
+- Held-out test week: **11.7% of the top 1,000 alerts were genuine**. Across all 6,670 alerts, it was 6.6%
+- The fairness check found Bitcoin and Shekel accounts drawing more alerts per laundering account than the typical currency (4.2 and 3.6, against a median of 2.5). It's logged as a risk, not hidden
+
+[Live site](https://lembuilds.github.io/governed-ai-aml/) · [Code & governance docs](https://github.com/LemBuilds/governed-ai-aml)
+
+### 🛡️ [B4UClick](https://lembuilds.github.io/b4uclick/): a private scam message checker
+
+You paste the text, email or WhatsApp message that doesn't feel right. B4UClick highlights the warning signs official scam advice describes, explains each one with its source, and tells you where to report it in Ghana, Nigeria, Ireland, the UK, the US or Canada.
+
+- **Private by design.** Your message is checked on your own device. The browser is told to block every outgoing connection, which is why it still works in airplane mode
+- **Guidance, not verdicts.** It won't call anything "safe". Instead of an accuracy figure, it publishes what it can't do
+- **Mobile money scams included**, like "I sent you money by mistake, please reverse it"
+- 78 automated tests, and a governance pack on privacy, misuse, accessibility and how AI was used to build it
+
+[Live site](https://lembuilds.github.io/b4uclick/) · [Code & governance docs](https://github.com/LemBuilds/b4uclick)
 
 *More coming: everyday tools that solve small, real problems.*
 
